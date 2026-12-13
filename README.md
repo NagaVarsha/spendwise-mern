@@ -90,23 +90,23 @@ npm test
 ## Screenshots
 **Application overview**
 
-![App overview](Screenshorts/Screenshot 2026-12-13 171037.png)
+![App overview](Screenshorts/Screenshot%202026-12-13%20171037.png)
 
 **Expense list and filters**
 
-![Expenses and filters](Screenshorts/Screenshot 2026-12-13 171044.png)
+![Expenses and filters](Screenshorts/Screenshot%202026-12-13%20171044.png)
 
 **Summary and validation**
 
-![Summary](Screenshorts/Screenshot 2026-12-13 171209.png)
+![Summary](Screenshorts/Screenshot%202026-12-13%20171209.png)
 
 **Data stored in MongoDB Atlas**
 
-![Atlas data](Screenshorts/Screenshot 2026-12-13 171336.png)
+![Atlas data](Screenshorts/Screenshot%202026-12-13%20171336.png)
 
 **Passing tests**
 
-![Tests passing](Screenshorts/Screenshot 2026-12-13 171726.png)
+![Tests passing](Screenshorts/Screenshot%202026-12-13%20171726.png)
 
 ## Known Limitations
 - No user authentication (a single shared expense list)
